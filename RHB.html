@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="RHB Hospitality - Bahi serviced apartments and Bab AlSalam hotels. Day 5 Figma assignment.">
+  <title>RHB Hospitality</title>
+  <link rel="stylesheet" href="styles/tailwind.css">
+  <link rel="stylesheet" href="styles/day5.css">
+</head>
+<body>
+  <a class="sr-only focus:not-sr-only focus:block focus:bg-paper focus:p-4" href="#main">Skip to content</a>
+  <div class="figma-pattern mx-auto max-w-[1440px]">
+    <header>
+      <p class="flex min-h-[45px] items-center justify-center bg-plum px-4 py-2 text-center text-sm text-white lg:text-2xl">Join Now For Our Newsletter For Weekly Updates About Us</p>
+      <div class="flex items-stretch bg-brand text-white">
+        <a href="#" aria-label="RHB home" class="flex shrink-0 items-center min-h-24 bg-paper px-3 py-3 md:px-6 lg:min-h-[134px] lg:w-[378px] lg:justify-center lg:px-12"><img src="assets/logo.png" alt="RHB Hospitality" width="155" height="70" class="h-10 w-auto md:h-14 lg:h-[80px]"></a>
+        <nav aria-label="Main navigation" class="hidden flex-1 items-center gap-10 px-8 text-base md:flex lg:px-[62px] lg:text-2xl"><a href="#brands">About RHB</a><a href="#bahi">Bahi</a><a href="#bab-alsalam">Bab Al Salam</a></nav>
+        <a href="#availability" class="my-auto ml-auto mr-2 whitespace-nowrap bg-paper md:mr-4 px-3 py-3 md:px-5 text-base text-brand lg:mr-12 lg:px-6 lg:py-2 lg:text-[32px]">Book Now</a>
+        <details class="relative my-auto mr-2 md:hidden">
+          <summary class="whitespace-nowrap px-2 py-3 text-sm">Menu</summary>
+          <nav aria-label="Mobile navigation" class="absolute right-0 top-full z-30 grid w-52 gap-6 bg-plum p-6 text-sm shadow-lg"><a href="#brands">About RHB</a><a href="#bahi">Bahi</a><a href="#bab-alsalam">Bab Al Salam</a></nav>
+        </details>
+      </div>
+    </header>
+
+    <main id="main">
+      <section aria-labelledby="hero-title" class="relative isolate flex min-h-[560px] items-center bg-[url(../assets/hero.jpg)] bg-cover bg-center px-6 py-16 md:px-12 lg:min-h-[781px] lg:px-[119px]">
+        <div class="absolute inset-0 -z-10 hero-wash"></div>
+        <div class="max-w-xl">
+          <p class="mb-3 text-lg lg:text-[40px]">Your Space.</p>
+          <h1 id="hero-title" class="text-6xl leading-none text-brand lg:text-[100px]">Your Story</h1>
+          <p class="mt-6 max-w-xs text-lg leading-relaxed lg:max-w-[520px] lg:text-[32px] lg:leading-tight">Get the fun and freedom of a local apartment, with the comfort and convenience of a boutique hotel.</p>
+          <a href="#availability" class="mt-8 inline-block border border-paper bg-brand px-7 py-3 text-lg text-white lg:text-[32px]">Book Now</a>
+        </div>
+        <aside id="best-price-offer" aria-label="Best price offer" class="absolute bottom-8 right-6 h-[165px] w-[164px] text-center text-white lg:bottom-auto lg:right-[145px] lg:top-[377px]">
+          <div class="absolute bottom-0 right-0 h-[150px] w-[150px] bg-brand shadow-lg">
+            <p class="flex h-[105px] items-center justify-center text-[31px] leading-[31px]">The Best<br>Price</p>
+            <a href="#availability" class="flex h-[45px] items-center justify-center bg-plum text-2xl leading-none">Book Now!</a>
+          </div>
+          <button type="button" data-close-price-offer aria-label="Close best price offer" class="absolute left-0 top-0 z-10 flex size-7 items-center justify-center rounded-full border-2 border-plum bg-paper text-plum">
+            <svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="m4 4 6 6M10 4l-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </button>
+        </aside>
+      </section>
+
+      <section id="availability" aria-label="Check availability" class="relative z-10 ml-auto max-w-5xl bg-brand p-6 text-white lg:-mt-[131px] lg:min-h-[131px] lg:max-w-[1054px]">
+        <form id="booking-form" class="grid items-end gap-5 sm:grid-cols-2 lg:grid-cols-[1fr_2fr_1fr_1fr_1.2fr]">
+          <label class="grid gap-2 text-sm">Stay<select name="stay" class="w-full bg-white/15 p-3 text-white"><option value="bahi" class="text-plum">Bahi by RHB</option><option value="bab-alsalam" class="text-plum">Bab AlSalam by RHB</option></select></label>
+          <fieldset class="grid grid-cols-2 gap-3"><legend class="sr-only">Stay dates</legend><label class="grid gap-2 text-sm">Check-in<input required type="date" name="checkin" class="w-full bg-white/15 p-3 text-white [color-scheme:dark]"></label><label class="grid gap-2 text-sm">Check-out<input required type="date" name="checkout" class="w-full bg-white/15 p-3 text-white [color-scheme:dark]"></label></fieldset>
+          <label class="grid gap-2 text-sm">Guests<select name="guests" class="w-full bg-white/15 p-3 text-white"><option class="text-plum">1 guest</option><option class="text-plum">2 guests</option><option selected class="text-plum">3 guests</option><option class="text-plum">4 guests</option></select></label>
+          <label class="grid gap-2 text-sm">Got A Code<input name="code" type="text" placeholder="Enter Code" class="w-full bg-white/15 p-3 text-white"></label>
+          <button type="submit" class="min-h-12 bg-plum px-4 py-3 text-sm">Check Availability</button>
+        </form>
+        <p id="booking-status" role="status" class="mt-3 text-sm" hidden></p>
+      </section>
+
+      <section id="brands" aria-labelledby="brands-title" class="px-6 py-16 md:px-12 lg:px-[100px] lg:pb-[160px] lg:pt-[120px]">
+        <div class="brand-intro mb-10 grid items-center gap-6 lg:mb-[79px] lg:min-h-[100px]">
+          <h2 id="brands-title" class="text-5xl text-brand lg:text-[100px] lg:leading-none">Our Brands</h2>
+          <p class="text-base leading-relaxed">RHB Hospitality is the parent hospitality group. Bahi by RHB is the serviced apartment brand. Bab AlSalam by RHB is the hotel brand. The website must clearly communicate this “House of Brands” structure while maintaining a premium, minimal, editorial hospitality experience.</p>
+        </div>
+        <div class="grid gap-5 md:grid-cols-2 lg:gap-[42px]">
+          <article id="bahi" class="relative bg-brand p-8 text-white lg:min-h-[245px] lg:p-8">
+            <h3 class="mb-4 text-4xl lg:text-[55px] lg:leading-none">Bahi By RHB</h3>
+            <p class="max-w-xl leading-relaxed lg:text-2xl lg:leading-[1.4]">Serviced apartment brand. Currently includes 3 Riyadh properties. Modern, practical, digital-first, and focused on short and extended stays.</p>
+            <a href="#contact" class="mt-4 inline-block border-b border-white/70 pb-1 text-sm">Discover Bahi</a>
+          </article>
+          <article id="bab-alsalam" class="relative bg-plum p-8 text-white lg:min-h-[245px] lg:p-8">
+            <h3 class="mb-4 text-4xl lg:text-[55px] lg:leading-none">Bab AlSalam by RHB</h3>
+            <p class="max-w-xl leading-relaxed lg:text-2xl lg:leading-[1.4]">Hotel brand. Currently includes 1 Madinah property. Calm, spiritual, elegant, warm, and focused on hospitality near Al-Masjid an-Nabawi.</p>
+            <a href="#contact" class="mt-4 inline-block border-b border-white/70 pb-1 text-sm">Discover Bab AlSalam</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="why-rhb" aria-labelledby="why-title" class="px-6 pb-16 md:px-12 lg:px-[100px] lg:pb-[185px]">
+        <h2 id="why-title" class="mb-10 text-5xl text-brand lg:text-[100px] lg:leading-none">Why Stay With RHB</h2>
+        <div class="grid gap-5">
+          <article class="relative isolate flex min-h-40 lg:min-h-[164px] items-center justify-end overflow-hidden bg-brand p-8 text-white">
+            <img src="assets/benefits.jpg" alt="" class="absolute inset-0 -z-20 h-full w-full object-cover object-[center_30%]"><div class="absolute inset-0 -z-10 bg-gradient-to-r from-transparent to-brand"></div>
+            <div class="max-w-full"><h3 class="text-3xl lg:text-[60px] lg:leading-none">Direct booking benefits</h3></div>
+          </article>
+          <article class="relative isolate flex min-h-40 lg:min-h-[164px] items-center overflow-hidden bg-plum p-8 text-white">
+            <img src="assets/trust.jpg" alt="" class="absolute inset-0 -z-20 h-full w-full -scale-x-100 object-cover object-[center_40%]"><div class="absolute inset-0 -z-10 bg-gradient-to-r from-plum to-plum/25"></div>
+            <div class="max-w-full"><h3 class="text-3xl lg:text-[60px] lg:leading-none">hospitality trust section</h3></div>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" aria-labelledby="contact-title" class="contact-pattern mx-6 mb-16 bg-gradient-to-r from-[#611316] to-brand px-6 py-12 text-white md:mx-12 md:px-12 lg:mx-[100px] lg:mb-[139px] lg:min-h-[695px] lg:px-24 lg:py-20">
+        <div class="contact-inner mx-auto max-w-2xl">
+          <h2 id="contact-title" class="mb-8 whitespace-normal text-4xl lg:text-[60px] lg:leading-none">Connect With RHB</h2>
+          <form id="contact-form" class="grid gap-5 sm:grid-cols-2">
+            <label class="grid gap-2 text-base lg:text-2xl">Your Name<input name="name" type="text" autocomplete="name" required class="border-0 bg-white/10 p-3 text-white"></label><label class="grid gap-2 text-base lg:text-2xl">Your Mail<input name="email" type="email" autocomplete="email" required class="border-0 bg-white/10 p-3 text-white"></label><label class="grid gap-2 text-base lg:text-2xl">Phone No.<input name="phone" type="tel" autocomplete="tel" required class="border-0 bg-white/10 p-3 text-white"></label>
+            <label class="grid gap-2 text-base lg:text-2xl">Topic<select name="subject" class="border-0 bg-white/10 p-3 text-white"><option class="text-plum">General enquiry</option><option class="text-plum">Bahi apartments</option><option class="text-plum">Bab AlSalam hotel</option></select></label>
+            <label class="grid gap-2 text-base sm:col-span-2 lg:text-2xl">Details<textarea name="message" rows="4" required class="border-0 bg-white/10 p-3 text-white"></textarea></label>
+            <button type="submit" class="min-h-12 bg-paper px-6 py-3 text-base text-brand sm:col-span-2 lg:text-2xl">Send</button>
+          </form>
+          <p id="contact-status" role="status" class="mt-4 text-sm" hidden></p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-plum text-white">
+      <div class="grid gap-10 px-6 py-14 sm:grid-cols-2 md:grid-cols-4 md:px-12 lg:min-h-[392px] lg:grid-cols-[1fr_1.3fr_1.1fr_1fr] lg:px-[119px] lg:py-16">
+        <a href="#" aria-label="RHB home" class="w-fit"><img src="assets/logo-light.png" alt="RHB Hospitality" width="155" height="70" class="h-10 w-auto md:h-14 lg:h-[80px]"></a>
+        <div><h2 class="mb-5 text-2xl lg:text-[40px]">Our Brands</h2><ul class="grid gap-3 text-sm lg:gap-5 lg:text-2xl"><li><a href="#bahi">Bahi</a></li><li><a href="#bab-alsalam">Bab AlSalam</a></li></ul></div>
+        <div><h2 class="mb-5 text-2xl lg:text-[40px]">Contact</h2><ul class="grid gap-3 text-sm lg:gap-5 lg:text-2xl"><li><a href="#contact" aria-label="Enquire about WhatsApp contact">Whatsapp</a></li><li><a href="#contact" aria-label="Enquire about Telegram contact">Telegram</a></li><li><a href="#contact">Instagram</a></li><li><a href="#contact">LinkedIn</a></li></ul></div>
+        <div><h2 class="mb-5 text-2xl lg:text-[40px]">CTA</h2><ul class="grid gap-3 text-sm lg:gap-5 lg:text-2xl"><li><a href="#availability">Book Now</a></li><li><a href="#availability">Check Availability</a></li></ul></div>
+      </div>
+      <p class="bg-brand px-4 py-3 text-center text-xs lg:min-h-[60px] lg:text-2xl">Copyrights reserved By @RHB2026-2027</p>
+    </footer>
+  </div>
+  <script src="scripts/forms.js" defer></script>
+</body>
+</html>

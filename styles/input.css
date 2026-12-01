@@ -1,0 +1,23 @@
+@import "tailwindcss";
+@source "../*.html";
+
+/* Shared Figma tokens. The inspected desktop frame is 1440 × 3621. */
+@theme {
+  --color-paper: #fffef5;
+  --color-brand: #a91f23;
+  --color-plum: #3c2b40;
+  --font-sans: "RB", "Segoe UI", Arial, sans-serif;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { background: var(--color-paper); color: var(--color-plum); }
+  /* Figma uses RB Regular. Its font file is not included in the shared design. */
+  h1, h2, h3 { font-family: var(--font-sans); font-weight: 400; }
+  button, summary, select { cursor: pointer; }
+  a, button, input, select, textarea, summary { outline-offset: 5px; }
+  :focus-visible { outline: 2px solid currentColor; }
+  input, select, textarea { min-width: 0; }
+  section[id] { scroll-margin-top: 24px; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+}

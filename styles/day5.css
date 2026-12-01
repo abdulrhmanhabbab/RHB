@@ -1,0 +1,28 @@
+/* DAY 5 only: decorative layers from the Figma reference. Layout uses Tailwind. */
+.figma-pattern {
+  background-image: linear-gradient(180deg, transparent 30%, #fffef5 64%), url('../assets/pattern.png');
+  background-repeat: no-repeat, repeat;
+}
+.contact-pattern { position: relative; isolation: isolate; overflow: hidden; }
+.contact-pattern::before {
+  content: '';
+  position: absolute;
+  inset: -50%;
+  z-index: -1;
+  pointer-events: none;
+  opacity: .08;
+  background: conic-gradient(from 45deg, transparent 0 25%, #f6a0a0 0 50%, transparent 0 75%, #f6a0a0 0);
+  background-size: 32rem 32rem;
+}
+.hero-wash {
+  background: linear-gradient(90deg, rgba(255,254,245,.87), rgba(244,240,255,.62) 45%, rgba(244,240,255,.52));
+}
+/* No real social profile URLs were supplied; footer links open the enquiry form. */
+@media (min-width: 1024px) {
+  .brand-intro { grid-template-columns: 1fr; gap: 24px; }
+  .contact-inner { width: 518px; max-width: 100%; }
+}
+@media (min-width: 1280px) {
+  .brand-intro { grid-template-columns: 525px 1fr; gap: 12px; }
+  .brand-intro h2 { font-size: 90px; white-space: nowrap; }
+}
