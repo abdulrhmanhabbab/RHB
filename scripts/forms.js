@@ -2,6 +2,14 @@
 (() => {
   const booking = document.querySelector('#booking-form');
   const contact = document.querySelector('#contact-form');
+  const bookingToggle = document.querySelector('#booking-toggle');
+  bookingToggle.addEventListener('click', () => {
+    const expanded = bookingToggle.getAttribute('aria-expanded') !== 'true';
+    bookingToggle.setAttribute('aria-expanded', String(expanded));
+    booking.classList.toggle('hidden', !expanded);
+    booking.classList.toggle('grid', expanded);
+    bookingToggle.querySelector('[data-booking-hint]').textContent = expanded ? 'Hide Your Details' : 'Enter Your Details';
+  });
   const today = new Date();
   const localDate = date => `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, '0')}-${String(date.getDate()).padStart(2, '0')}`;
   const checkin = booking.elements.checkin;
@@ -37,6 +45,6 @@
   const close = offer?.querySelector('[data-close-price-offer]');
   close?.addEventListener('click', () => {
     offer.hidden = true;
-    offer.closest('section').querySelector('a[href="#availability"]')?.focus({ preventScroll: true });
+    document.querySelector('section[aria-labelledby="hero-title"] a[href="#availability"]')?.focus({ preventScroll: true });
   });
 })();

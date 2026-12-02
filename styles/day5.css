@@ -17,12 +17,14 @@
 .hero-wash {
   background: linear-gradient(90deg, rgba(255,254,245,.87), rgba(244,240,255,.62) 45%, rgba(244,240,255,.52));
 }
+.mobile-menu-toggle { list-style: none; }
+.mobile-menu-toggle::-webkit-details-marker { display: none; }
 /* No real social profile URLs were supplied; footer links open the enquiry form. */
 @media (min-width: 1024px) {
   .brand-intro { grid-template-columns: 1fr; gap: 24px; }
   .contact-inner { width: 518px; max-width: 100%; }
 }
 @media (min-width: 1280px) {
-  .brand-intro { grid-template-columns: 525px 1fr; gap: 12px; }
-  .brand-intro h2 { font-size: 90px; white-space: nowrap; }
+  .brand-intro { grid-template-columns: 450px 1fr; gap: 12px; }
+  .brand-intro h2 { font-size: 78px; white-space: nowrap; }
 }
